@@ -18,4 +18,4 @@
 
 7. Push the release to Github: `git push --tags`
 
-8. Submit the release to http://mentors.debian.net/ and ping the sponsor
+8. Submit the release to http://mentors.debian.net/ and ping the sponsor: `dput -f mentors ../dh-virtualenv_x.y-debianversion_amd64.changes`
